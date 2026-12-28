@@ -36,7 +36,7 @@
     <title>Sqids Encoder &amp; Decoder Online – Free, In-Browser | SQID-WASM</title>
     <meta name="title" content="SQID-WASM: Free Online Sqids Encoder & Decoder | WebAssembly Tool">
     <meta name="description"
-          content="Free online Sqids encoder and decoder. Convert numbers to short, URL-safe IDs and back instantly. Runs 100% in your browser with WebAssembly, no data sent to a server."/>
+          content="Free online Sqids encoder and decoder. Convert numbers to short, URL-safe IDs and back instantly. Runs in your browser with WebAssembly, so your input stays on your device."/>
     <meta name="author" content="Farid Ghoorchian"/>
     <meta name="application-name" content="SQID-WASM"/>
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -52,7 +52,7 @@
     <meta property="og:locale" content="en_US"/>
     <meta property="og:title" content="SQID-WASM: Free Online Sqids Encoder & Decoder Tool"/>
     <meta property="og:description"
-          content="Free online Sqids encoder and decoder. Convert numbers to short, URL-safe IDs and back instantly. Runs 100% in your browser with WebAssembly, no data sent to a server."/>
+          content="Free online Sqids encoder and decoder. Convert numbers to short, URL-safe IDs and back instantly. Runs in your browser with WebAssembly, so your input stays on your device."/>
     <meta property="og:image" content="https://farid-ghr.pro/logo.jpg"/>
     <meta property="og:image:secure_url" content="https://farid-ghr.pro/logo.jpg"/>
     <meta property="og:image:type" content="image/jpeg"/>
@@ -66,7 +66,7 @@
     <meta name="twitter:creator" content="@faridgh1991"/>
     <meta name="twitter:title" content="SQID-WASM: Free Online Sqids Encoder & Decoder Tool"/>
     <meta name="twitter:description"
-          content="Free online Sqids encoder and decoder. Convert numbers to short, URL-safe IDs and back instantly. Runs 100% in your browser with WebAssembly, no data sent to a server."/>
+          content="Free online Sqids encoder and decoder. Convert numbers to short, URL-safe IDs and back instantly. Runs in your browser with WebAssembly, so your input stays on your device."/>
     <meta name="twitter:image" content="https://farid-ghr.pro/logo.jpg"/>
     <meta name="twitter:image:alt" content="SQID-WASM Tool Interface"/>
 
@@ -132,7 +132,7 @@
                 "Convert many values at once, one per line",
                 "WebAssembly-powered for speed",
                 "URL-safe ID generation",
-                "Privacy-focused (client-side processing)",
+                "Client-side processing",
                 "Free to use",
                 "No registration required"
             ],
@@ -272,7 +272,7 @@
                     "name": "Is my data sent anywhere?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "No. Encoding and decoding run entirely in your browser with WebAssembly. Nothing you type is uploaded to a server."
+                        "text": "Not what you type: encoding and decoding run entirely in your browser with WebAssembly, and your input is not uploaded. The page itself loads Google Analytics and Sabavision ads, which collect visit and device data and may store identifiers in your browser."
                     }
                 }
             ]
@@ -315,7 +315,7 @@
                 </p>
                 <ul class="feature-chips" aria-label="Highlights">
                     <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Runs in your browser</li>
-                    <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> No data sent to a server</li>
+                    <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Your input stays on your device</li>
                     <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Free, no sign-up</li>
                 </ul>
             </header>
@@ -400,6 +400,10 @@
                 </section>
             </div>
         </section>
+
+        <aside class="ad-slot" aria-label="Advertisement">
+            <div id="sabavision_zone_13804-Z567_plate"></div>
+        </aside>
 
         <article class="seo-content">
             <section aria-labelledby="what-is-a-sqid">
@@ -510,7 +514,7 @@
                 </details>
                 <details>
                     <summary>Is my data sent anywhere?</summary>
-                    <p>No. Encoding and decoding run entirely in your browser with WebAssembly. Nothing you type is uploaded to a server.</p>
+                    <p>Not what you type: encoding and decoding run entirely in your browser with WebAssembly, and your input is not uploaded. The page itself loads Google Analytics and Sabavision ads, which collect visit and device data and may store identifiers in your browser.</p>
                 </details>
             </section>
         </article>
@@ -527,6 +531,14 @@
 
 <script src="assets/wasm_exec.js"></script>
 <script src="assets/script.js"></script>
+
+<!-- Sabavision ads: manual mode so the script can load async and never hold up the tool -->
+<script>
+    var sabaVisionWebsiteID = 'd5fd4ca0-35e0-4403-b379-d9a168f4e4c3';
+    var sabaVisionWebsitePage = 'ALL';
+    var _DoxIsManual = true;
+</script>
+<script async src="https://app.sabavision.com/dox/dox.min.js" onload="Dox.initialize()"></script>
 
 </body>
 </html>

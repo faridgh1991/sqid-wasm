@@ -514,6 +514,18 @@ a:hover {
     transform: translateX(-50%) translateY(-6px);
 }
 
+/* Ad banner: 300x100, height reserved so the page doesn't jump when it loads */
+.ad-slot {
+    width: 300px;
+    max-width: 100%;
+    min-height: 100px;
+    margin: 2rem auto 0;
+}
+
+.ad-slot iframe {
+    display: block;
+}
+
 /* Content */
 .seo-content {
     max-width: 820px;

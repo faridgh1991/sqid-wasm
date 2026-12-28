@@ -514,6 +514,15 @@ a:hover {
     transform: translateX(-50%) translateY(-6px);
 }
 
+/* Ad banner, 728x90 desktop / 300x100 mobile: size reserved so the page doesn't jump when it loads.
+   Yektanet forbids ad-like class names around its code and styling the code itself. */
+.below-tool {
+    width: 728px;
+    max-width: 100%;
+    min-height: 90px;
+    margin: 2rem auto 0;
+}
+
 /* Content */
 .seo-content {
     max-width: 820px;
@@ -799,6 +808,11 @@ details p {
     .panel {
         height: auto;
         min-height: 170px;
+    }
+
+    .below-tool {
+        width: 300px;
+        min-height: 100px;
     }
 
     .text-area {
